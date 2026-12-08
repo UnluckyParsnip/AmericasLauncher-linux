@@ -188,6 +188,8 @@ Download `AmericasLauncher-vX.Y.Z-linux-x64.AppImage` (or the `.tar.gz`) from th
 
 To build: `dotnet run --project src/AmericasLauncher.Linux` (.NET 10 SDK), or `packaging/linux/build.sh <version>` for the AppImage and tar.gz.
 
+On NixOS, enter `nix develop` at the repository root, then run `dotnet run --project src/AmericasLauncher.Linux`. The shell supplies the launcher and runner build dependencies without changing system configuration. Building runners also needs working rustup toolchains; their downloaded binaries may require NixOS's `programs.nix-ld.enable` to be configured separately. Game execution still requires a working Vulkan driver.
+
 ## Building the Launcher
 
 ```powershell
